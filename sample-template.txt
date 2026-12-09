@@ -1,0 +1,3 @@
+Why, hello @@NAME@@!
+
+How are you on this fine @@DAY_OF_WEEK@@?
